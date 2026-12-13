@@ -1,0 +1,8 @@
+# MATLAB editor backups
+*.asv
+*.m~
+*.autosave
+
+# Operating system files
+Thumbs.db
+.DS_Store
