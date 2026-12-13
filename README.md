@@ -4,7 +4,7 @@ An implementation of a genetic algorithm for nonlinear function approximation, a
 
 ## Genetic algorithm for function approximation
 
-[MATLAB script](genetic-algorithm-function-approximation/src/GeneticAlgorithm.m) · [Report (Greek PDF)](genetic-algorithm-function-approximation/docs/report.pdf)
+[MATLAB script](genetic-algorithm-function-approximation/src/GeneticAlgorithm.m) · [Report (Greek PDF)](genetic-algorithm-function-approximation/docs/report_project.pdf)
 
 The task is to approximate a static nonlinear function with two inputs and one output. I fit a weighted sum of **10 two-dimensional Gaussian basis functions**, optimizing each Gaussian's center, widths, and weight. The target function generates synthetic input–output samples. The algorithm fits the model using the training samples and reports error on separate validation samples.
 
@@ -16,9 +16,9 @@ The task is to approximate a static nonlinear function with two inputs and one o
 
 | Exercise | What it compares | Report |
 | --- | --- | --- |
-| [01 · One-dimensional search](exercises/01-one-dimensional-search/src/) | Dichotomous search, golden-section search, Fibonacci search, and derivative-based bisection. The experiments track how the search interval contracts and how many evaluations are needed at different tolerances. | [PDF](exercises/01-one-dimensional-search/docs/report.pdf) |
-| [02 · Unconstrained optimization](exercises/02-unconstrained-optimization/src/) | Steepest descent, Newton's method, and Levenberg–Marquardt. The comparison varies the initial point and step-size rule, including fixed steps, golden-section line search, and Armijo backtracking. | [PDF](exercises/02-unconstrained-optimization/docs/report.pdf) |
-| [03 · Projected gradient descent](exercises/03-projected-gradient-descent/src/) | Gradient descent on a quadratic with several step sizes, followed by projection onto box constraints. The experiments show how the step size affects convergence and how projection changes the iterates. | [PDF](exercises/03-projected-gradient-descent/docs/report.pdf) |
+| [01 · One-dimensional search](exercises/01-one-dimensional-search/src/) | Dichotomous search, golden-section search, Fibonacci search, and derivative-based bisection. The experiments track how the search interval contracts and how many evaluations are needed at different tolerances. | [PDF](exercises/01-one-dimensional-search/docs/report_01.pdf) |
+| [02 · Unconstrained optimization](exercises/02-unconstrained-optimization/src/) | Steepest descent, Newton's method, and Levenberg–Marquardt. The comparison varies the initial point and step-size rule, including fixed steps, golden-section line search, and Armijo backtracking. | [PDF](exercises/02-unconstrained-optimization/docs/report_02.pdf) |
+| [03 · Projected gradient descent](exercises/03-projected-gradient-descent/src/) | Gradient descent on a quadratic with several step sizes, followed by projection onto box constraints. The experiments show how the step size affects convergence and how projection changes the iterates. | [PDF](exercises/03-projected-gradient-descent/docs/report_03.pdf) |
 
 ## Run the experiments
 
